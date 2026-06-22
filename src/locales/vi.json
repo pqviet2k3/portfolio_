@@ -1,0 +1,91 @@
+{
+  "RootLayout": {
+    "home_link": "Trang chủ",
+    "about_link": "Giới thiệu",
+    "counter_link": "Bộ đếm",
+    "portfolio_link": "Portfolio",
+    "sign_in_link": "Đăng nhập",
+    "sign_up_link": "Đăng ký"
+  },
+  "BaseTemplate": {
+    "description": "Mã khởi đầu cho Next.js với Tailwind CSS",
+    "footer_text": "© {year} {name}. Được tạo bởi <author></author>.",
+    "main_navigation_label": "Điều hướng chính"
+  },
+  "Index": {
+    "meta_title": "Quoc Viet Pham | Java Backend Developer",
+    "meta_description": "Portfolio của Quoc Viet Pham — Java Backend Developer chuyên về microservices, Kafka, Redis và kiến trúc hệ thống có khả năng mở rộng.",
+    "logo": "QVP",
+    "nav_skills": "Kỹ năng",
+    "nav_experience": "Kinh nghiệm",
+    "nav_education": "Học vấn",
+    "hero_name": "Quoc Viet Pham",
+    "hero_subtitle": "Java Backend Developer | Microservices & System Architecture",
+    "hero_description": "Backend Developer đam mê kiến trúc hệ thống có khả năng mở rộng và hướng tới vị trí Technical Team Leader.",
+    "hero_cta_primary": "Xem kinh nghiệm",
+    "hero_cta_secondary": "Tải CV",
+    "skills_title": "Kỹ năng kỹ thuật",
+    "experience_title": "Kinh nghiệm làm việc",
+    "education_title": "Học vấn & Chứng chỉ",
+    "education_label": "Học vấn",
+    "certifications_label": "Chứng chỉ",
+    "footer_text": "© 2026 Quoc Viet Pham"
+  },
+  "Counter": {
+    "meta_title": "Bộ đếm",
+    "meta_description": "Ví dụ thao tác cơ sở dữ liệu",
+    "security_powered_by": "Bảo mật, phát hiện bot và giới hạn tốc độ được hỗ trợ bởi"
+  },
+  "CounterForm": {
+    "presentation": "Bộ đếm được lưu trong cơ sở dữ liệu và tăng theo giá trị bạn cung cấp.",
+    "label_increment": "Tăng thêm",
+    "button_increment": "Tăng",
+    "error_increment_range": "Giá trị phải từ 1 đến 3"
+  },
+  "CurrentCount": {
+    "count": "Số lượng: {count}"
+  },
+  "About": {
+    "meta_title": "Giới thiệu",
+    "meta_description": "Mô tả trang giới thiệu",
+    "about_paragraph": "Chào mừng đến trang Giới thiệu! Chúng tôi là đội ngũ đam mê phát triển phần mềm chất lượng.",
+    "translation_powered_by": "Dịch thuật được hỗ trợ bởi"
+  },
+  "Portfolio": {
+    "meta_title": "Portfolio",
+    "meta_description": "Chào mừng đến trang portfolio của tôi!",
+    "presentation": "Chào mừng đến trang portfolio! Tại đây bạn sẽ tìm thấy tuyển tập các dự án và thành tựu của tôi.",
+    "portfolio_name": "Portfolio {name}",
+    "error_reporting_powered_by": "Báo cáo lỗi được hỗ trợ bởi"
+  },
+  "PortfolioSlug": {
+    "meta_title": "Portfolio {slug}",
+    "meta_description": "Mô tả Portfolio {slug}",
+    "header": "Portfolio {slug}",
+    "content": "Tạo bộ tài liệu quảng bá và yếu tố thương hiệu cho sự kiện doanh nghiệp. Thiết kế chủ đề thống nhất về mặt hình ảnh, bao gồm logo, poster, banner và tài sản số.",
+    "code_review_powered_by": "Code review được hỗ trợ bởi"
+  },
+  "SignIn": {
+    "meta_title": "Đăng nhập",
+    "meta_description": "Đăng nhập tài khoản một cách dễ dàng."
+  },
+  "SignUp": {
+    "meta_title": "Đăng ký",
+    "meta_description": "Tạo tài khoản nhanh chóng qua quy trình đăng ký trực quan."
+  },
+  "Dashboard": {
+    "hello_message": "Xin chào {email}!",
+    "alternative_message": "Cần tính năng nâng cao? Multi-tenancy & Teams, Roles & Permissions, Shadcn UI, End-to-End Typesafety với oRPC, Stripe Payment, Light / Dark mode. Thử <url></url>.",
+    "max_message": "Hoặc cần auth stack tự host (Better Auth)? Thử <url></url>."
+  },
+  "DashboardLayout": {
+    "meta_title": "Bảng điều khiển",
+    "meta_description": "Quản lý tài khoản từ bảng điều khiển.",
+    "dashboard_link": "Bảng điều khiển",
+    "user_profile_link": "Quản lý tài khoản",
+    "sign_out": "Đăng xuất"
+  },
+  "LocaleSwitcher": {
+    "change_language": "Đổi ngôn ngữ"
+  }
+}
